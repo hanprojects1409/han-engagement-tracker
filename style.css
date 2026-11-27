@@ -1002,3 +1002,91 @@ opacity .2s ease !important;
 transform: translateY(-1px) !important;
 opacity: .9 !important;
 }
+
+
+/* =================================
+   POST MODAL — IMAGE PREVIEW
+================================= */
+
+#modal .modal-content {
+    position: relative;
+}
+
+/* Main modal layout */
+
+#modal .modal-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+}
+
+/* Thumbnail container */
+
+#modal .modal-thumbnail {
+    flex: 0 0 34%;
+    max-width: 190px;
+    aspect-ratio: 3 / 4;
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #f0ece5;
+}
+
+/* Thumbnail image */
+
+#modal .modal-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Image fallback */
+
+#modal .modal-thumbnail .post-thumbnail-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #8c8177;
+}
+
+/* Post information */
+
+#modal .modal-details {
+    flex: 1;
+    min-width: 0;
+}
+
+#modal .modal-details h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #3b3028;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 480px) {
+
+    #modal .modal-layout {
+        gap: 14px;
+    }
+
+    #modal .modal-thumbnail {
+        flex-basis: 32%;
+    }
+
+    #modal .modal-details h2 {
+        font-size: 22px;
+    }
+
+}
